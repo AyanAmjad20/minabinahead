@@ -1,0 +1,14 @@
+div {
+    display: flex;
+    background-color: blue;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    color: red;
+    height: 100vh;           /* for example, full viewport height */
+    width: 100%; 
+}
